@@ -13,12 +13,12 @@ dependencies:
   dart_mappable: ^4.11.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.2
+  flutter_bloc: ^9.1.3
   flutter_localizations:
     sdk: flutter
   flutter_secure_storage: ^11.2.0
   get_it: ^9.3.0
-  go_router: ^18.1.5
+  go_router: ^18.2.0
   home_widget: ^0.10.0
   http: ^1.6.0
   intl: ^0.20.3
@@ -29,7 +29,7 @@ dependencies:
 
 dev_dependencies:
   alchemist: ^0.15.0
-  bloc_test: ^10.0.1
+  bloc_test: ^10.0.2
   build_runner: ^2.17.1
   dart_mappable_builder: ^4.11.0
   flutter_launcher_icons: ^0.14.4
@@ -39,7 +39,7 @@ dev_dependencies:
   mocktail: ^1.0.5
   plugin_platform_interface: ^2.1.8
   url_launcher_platform_interface: ^2.3.2
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
 
 flutter:
   generate: true
